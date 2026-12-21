@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SANJAY CREATOR AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#090d20;color:white}
+header{text-align:center;padding:35px 15px;background:linear-gradient(120deg,#17104a,#25216d)}
+h1{color:#a99aff;font-size:30px;margin:8px}
+header p{color:#ddd}
+button{background:#7657ed;color:white;border:0;padding:12px 18px;border-radius:9px;cursor:pointer}
+nav{text-align:center;padding:15px}
+nav button{margin:4px}
+main{max-width:950px;margin:auto;padding:20px}
+h2{color:#b5a5ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.card{background:#171d38;padding:20px;border:1px solid #34345e;border-radius:15px}
+.card h3{color:#c2b5ff}
+.card p{color:#c8c9d5;line-height:1.5}
+.price{font-size:25px;color:#a99aff;font-weight:bold}
+.notice{background:#28233f;padding:15px;border-radius:10px;margin-top:20px;color:#eee}
+footer{text-align:center;padding:30px;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<h1>SANJAY CREATOR AI</h1>
+<p id="tagline">તમારું AI ક્રિએશન પ્લેટફોર્મ</p>
+<button onclick="setLang('gu')">ગુજરાતી</button>
+<button onclick="setLang('hi')">हिन्दी</button>
+</header>
+<nav>
+<button onclick="document.getElementById('tools').scrollIntoView()">AI Tools</button>
+<button onclick="document.getElementById('plans').scrollIntoView()">Plans</button>
+</nav>
+<main>
+<h2 id="tooltitle">અમારા AI Tools</h2>
+<div class="grid" id="tools">
+<div class="card"><h3>🎭 AI Character Creator</h3><p id="c1">તમારું પોતાનું AI પાત્ર બનાવો.</p><button onclick="demo()">Try Now</button></div>
+<div class="card"><h3>🎬 Text to Video</h3><p id="c2">લખાણથી વિડિયો બનાવો.</p><button onclick="demo()">Try Now</button></div>
+<div class="card"><h3>🖼️ Image to Video</h3><p id="c3">ફોટોથી વિડિયો બનાવો.</p><button onclick="demo()">Try Now</button></div>
+<div class="card"><h3>🎨 AI Image Generator</h3><p id="c4">AI થી નવી તસવીરો બનાવો.</p><button onclick="demo()">Try Now</button></div>
+<div class="card"><h3>🎙️ AI Voice</h3><p id="c5">AI અવાજ અને વોઇસ બનાવો.</p><button onclick="demo()">Try Now</button></div>
+<div class="card"><h3>✍️ Script Writer</h3><p id="c6">વિડિયો માટે સ્ક્રિપ્ટ લખો.</p><button onclick="demo()">Try Now</button></div>
+</div>
+<h2 id="plantitle">અમારા Plans</h2>
+<div class="grid" id="plans">
+<div class="card"><h3>Free Plan</h3><div class="price">₹0</div><p>5 Free Video Credits</p></div>
+<div class="card"><h3>Starter</h3><div class="price">₹49</div><p>10 Videos</p></div>
+<div class="card"><h3>Creator</h3><div class="price">₹99</div><p>25 Videos</p></div>
+<div class="card"><h3>Pro</h3><div class="price">₹199</div><p>50 Videos</p></div>
+</div>
+<div class="notice" id="notice">
+<strong>નોંધ:</strong> આ વેબસાઇટનું શરૂઆતનું ડેમો વર્ઝન છે. AI જનરેશન, Google Login, ક્રેડિટ્સ અને પેમેન્ટ હજી જોડાયેલા નથી. કોઈ પેમેન્ટ ન કરો.
+</div>
+</main>
+<footer>© 2026 SANJAY CREATOR AI</footer>
+<script>
+function demo(){
+alert("આ AI ટૂલ હજી ડેમો છે. અસલી સુવિધા ટૂંક સમયમાં જોડાશે.");
+}
+function setLang(lang){
+if(lang==="hi"){
+document.getElementById("tagline").innerText="आपका AI क्रिएशन प्लेटफॉर्म";
+document.getElementById("tooltitle").innerText="हमारे AI टूल्स";
+document.getElementById("plantitle").innerText="हमारे प्लान";
+document.getElementById("c1").innerText="अपना AI कैरेक्टर बनाएं।";
+document.getElementById("c2").innerText="टेक्स्ट से वीडियो बनाएं।";
+document.getElementById("c3").innerText="फोटो से वीडियो बनाएं।";
+document.getElementById("c4").innerText="AI से नई तस्वीरें बनाएं।";
+document.getElementById("c5").innerText="AI आवाज बनाएं।";
+document.getElementById("c6").innerText="वीडियो के लिए स्क्रिप्ट लिखें।";
+document.getElementById("notice").innerHTML="<strong>नोट:</strong> यह वेबसाइट का शुरुआती डेमो है। AI जनरेशन, Google Login, क्रेडिट और पेमेंट अभी जुड़े नहीं हैं। कोई पेमेंट न करें।";
+}else{location.reload();}
+}
+</script>
+</body>
+</html>
